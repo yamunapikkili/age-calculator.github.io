@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animated Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container fade-in">
+        <h1>Age Calculator</h1>
+
+        <label>Date of Birth</label>
+        <input type="date" id="dob">
+
+        <button id="calcBtn" onclick="calculateAge()">Calculate</button>
+        <button onclick="resetApp()" class="reset">Reset</button>
+
+        <!-- 🔄 LOADING SPINNER -->
+        <div id="loader" class="loader"></div>
+
+        <div id="result"></div>
+
+        <button onclick="toggleDarkMode()" class="dark-btn">🌙 Dark Mode</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
